@@ -1,0 +1,258 @@
+{
+  "profile": {
+    "name": "د. ميسم",
+    "role": "الذكاء الاصطناعي، التحول الرقمي، وتكنولوجيا الأزياء",
+    "intro": "دكتورة ومهندسة متخصصة في تكنولوجيا الأزياء، الأقمشة الذكية، والتحول الرقمي لخطوط إنتاج الصناعات النسيجية، مع خبرة في التدريب، التنسيق، والربط بين المعرفة التطبيقية وسوق العمل.",
+    "availability": "متاحة للتدريب والتعاون في الذكاء الاصطناعي، التحول الرقمي، تكنولوجيا الأزياء، الأقمشة الذكية، وتطوير خطوط الإنتاج.",
+    "contacts": [
+      {
+        "title": "تيك توك",
+        "description": "ورشات ونشاطات في التعليم والتدريب وتكنولوجيا الأزياء.",
+        "year": "2026",
+        "category": "social",
+        "link": "https://www.tiktok.com/@dr.eng.maysam?_r=1&_t=ZS-959INhtTXZi"
+      },
+        {
+          "title": "الجمعية السورية لمصممي الأزياء",
+          "description": "عضو عامل ومدرب في الجمعية السورية لمصممي الأزياء.",
+          "year": "2025",
+          "category": "contact",
+          "link": "https://www.facebook.com/share/p/wf757BebunhC77VN/"
+        },
+        {
+          "title": "واتساب",
+          "description": "للتواصل المباشر بخصوص التدريب والتعاون: +966 54 541 9477",
+          "year": "2026",
+          "category": "contact",
+          "link": "https://wa.me/966545419477"
+        }
+      ]
+  },
+  "achievements": [
+    {
+      "title": "أفضل مشروع نسيج مبتكر في معرض دمشق الدولي",
+      "description": "المشاركة في معرض دمشق الدولي ضمن قسم المخترعين، والفوز بأفضل مشروع نسيج مبتكر لعام 2025 مع التكريم من وزارة الاقتصاد والصناعة.",
+      "year": "2025",
+      "category": "achievement",
+      "link": "https://drive.google.com/drive/folders/16Xc91us_vxYbjXJbnQcYmjcB9AljOcvw?usp=sharing"
+    },
+    {
+      "title": "بحث تطبيقي في خيوط الغرافين الناقلة للكهرباء",
+      "description": "نشر مقالة علمية حول تصنيع خيط معزز بحبر الغرافين الناقل للتيار الكهربائي في The Journal of The Textile Institute ضمن Taylor & Francis والمصنفة Q2 والمدرجة في Scopus.",
+      "year": "2024",
+      "category": "achievement",
+      "link": "https://doi.org/10.1080/00405000.2024.2308938"
+    },
+    {
+      "title": "براءة اختراع في الأقمشة الذكية",
+      "description": "تغطية إعلامية لرسالة الدكتوراه التي نتج عنها براءة اختراع لقماش ناقل للكهرباء قائم على حبر الغرافين.",
+      "year": "2024",
+      "category": "achievement",
+      "link": "https://www.facebook.com/share/v/psubFmX2sB1P1zyE/"
+    },
+    {
+      "title": "مشروع تأهيل كوادر القطاع النسيجي للتحول الرقمي",
+      "description": "تنسيق وتنفيذ مشروع مع منظمة UNDP والقطاع العام والخاص النسيجي لإدخال التحول الرقمي على خطوط الإنتاج، وانتهى بمعرض هو الأول من نوعه في القطاع العام لعرض منتجات منجزة ببرامج الأزياء الرقمية.",
+      "year": "2023",
+      "category": "achievement",
+      "link": "https://drive.google.com/file/d/16AkjyaHPfc2q7vgD8i8rNfhEdbaAzbEf/view?usp=sharing"
+    },
+    {
+      "title": "تغطية إعلامية لمشروع التدريب مع القطاع العام والخاص",
+      "description": "تغطية صحفية لمشروع التدريب المنسق والمنفذ لأول مرة كتعاون بين القطاعين العام والخاص في المجال النسيجي.",
+      "year": "2023",
+      "category": "achievement",
+      "link": "https://images.app.goo.gl/eG234eWbzHMZg2dq8"
+    },
+    {
+      "title": "آلة مؤتمتة لقص تصاميم القماش CNC",
+      "description": "مشروع السنة الرابعة في هندسة ميكانيك الصناعات النسيجية بعنوان تصميم وتنفيذ آلة مؤتمتة لقص تصاميم القماش CNC، ونيل شهادة تفوق في معرض الباسل للاختراع.",
+      "year": "2019",
+      "category": "achievement",
+      "link": "https://www.facebook.com/share/p/hDVrCyAP4w41Foht/"
+    }
+  ],
+  "research": [
+    {
+      "title": "Manufacturing of a Graphene-Based Conductive Yarn",
+      "description": "مقالة علمية منشورة حول تصنيع خيط معزز بحبر الغرافين الناقل للتيار الكهربائي في The Journal of The Textile Institute ضمن دار النشر Taylor & Francis، ومدرجة في Scopus ومصنفة Q2.",
+      "year": "2024",
+      "category": "research",
+      "link": "https://doi.org/10.1080/00405000.2024.2308938"
+    },
+    {
+      "title": "صفحة البحث في Taylor & Francis",
+      "description": "رابط صفحة النشر للبحث العلمي الخاص بخيوط الغرافين الناقلة للكهرباء.",
+      "year": "2024",
+      "category": "research",
+      "link": "https://www.tandfonline.com/doi/full/10.1080/00405000.2024.2308938"
+    },
+    {
+      "title": "رسالة الدكتوراه في الأقمشة الذكية",
+      "description": "تغطية إعلامية لرسالة الدكتوراه وما نتج عنها من ابتكار وبراءة اختراع لقماش ناقل للكهرباء قائم على أحبار الغرافين.",
+      "year": "2024",
+      "category": "research",
+      "link": "https://www.facebook.com/share/v/psubFmX2sB1P1zyE/"
+    }
+  ],
+  "events": [
+    {
+      "title": "ندوة الذكاء الاصطناعي والتحول الرقمي في جدة",
+      "description": "المشاركة في ندوة بعنوان الذكاء الاصطناعي والتحول الرقمي لأتمتة خطوط الإنتاج في صناعة الأزياء ضمن معرض الأزياء والنسيج في جدة، مع التكريم من نادي رواد الأزياء.",
+      "year": "2025",
+      "category": "event",
+      "link": "https://drive.google.com/drive/folders/1yTotL7tDVqpe-Fh-Xpq3NPGX3mcctz5O?usp=sharing"
+    },
+    {
+      "title": "ندوة الذكاء الاصطناعي والتحول الرقمي في الرياض",
+      "description": "المشاركة في ندوة عن أتمتة خطوط الإنتاج في صناعة الأزياء ضمن معرض الأزياء والنسيج في الرياض، مع التكريم من شركة Pyramids.",
+      "year": "2025",
+      "category": "event",
+      "link": "https://drive.google.com/file/d/1LXJ5y72n4aT5bMXSFfeA9eIxtniqmCl6/view?usp=sharing"
+    },
+    {
+      "title": "معرض دمشق الدولي - قسم المخترعين",
+      "description": "المشاركة في معرض دمشق الدولي ضمن قسم المخترعين لعام 2025 والفوز بأفضل مشروع نسيج مبتكر.",
+      "year": "2025",
+      "category": "event",
+      "link": "https://drive.google.com/drive/folders/16Xc91us_vxYbjXJbnQcYmjcB9AljOcvw?usp=sharing"
+    },
+    {
+      "title": "ندوة التحول الرقمي والذكاء الاصطناعي في تكنولوجيا الأزياء",
+      "description": "المشاركة في ندوة ضمن معرض الأزياء والنسيج في الرياض لعام 2024 حول التحول الرقمي والذكاء الاصطناعي في تكنولوجيا الأزياء.",
+      "year": "2024",
+      "category": "event",
+      "link": "https://drive.google.com/drive/folders/1h1Ws99BGh7zI5p6LTniQ1b9-wBZvbWOV?usp=drive_link"
+    },
+    {
+      "title": "دعوة ندوة الذكاء الاصطناعي والتحول الرقمي",
+      "description": "رابط الدعوة الخاصة بندوة الذكاء الاصطناعي والتحول الرقمي في تكنولوجيا الأزياء ضمن معرض الأزياء والنسيج في الرياض.",
+      "year": "2024",
+      "category": "event",
+      "link": "https://www.facebook.com/share/p/HDKMVW93XK5NbnZE/"
+    },
+    {
+      "title": "معرض أعمال 2024 مع منظمة الأونروا",
+      "description": "معرض أعمال للكوادر المستفيدة من الحقائب التدريبية الخاصة بالتحول الرقمي في تكنولوجيا الأزياء والمنفذة في منظمة الأونروا ومعهد الشرق الأوسط.",
+      "year": "2024",
+      "category": "event",
+      "link": "https://drive.google.com/file/d/1Df_ro_P_JoLDieg9f7I0hB4WAepXUedz/view?usp=sharing"
+    },
+    {
+      "title": "العرض التقديمي لمعرض أعمال 2024",
+      "description": "عرض تقديمي منفذ لمعرض الأعمال بعد تطوير مناهج تصميم الأزياء الرقمي وتدريب الكوادر وطلاب معهد الشرق الأوسط، وتحويل الطالب من مستهلك إلى منتج عبر تنفيذ قطع عملية وبيعها وربط المستفيدين بسوق العمل.",
+      "year": "2024",
+      "category": "event",
+      "link": "https://drive.google.com/file/d/1NoR_ipj1w9ebWTVVhQJkQfv5OoUt0bZp/view?usp=sharing"
+    },
+    {
+      "title": "معرض مسايا للعروس",
+      "description": "تنظيم معرض مسايا للعروس والمساهمة في تنسيق عروض الأزياء والمشاركة في تقديم عرض أزياء، مع عرض التكريم الذي تم الحصول عليه في المعرض.",
+      "year": "2024",
+      "category": "event",
+      "link": "https://drive.google.com/drive/folders/11t3KUiLdZTqS_oah6HG_RvYN-pKBqgxH?usp=drive_link"
+    },
+    {
+      "title": "مشاركة في معرض مسايا للأعراس",
+      "description": "المساهمة في تنسيق معرض مسايا للأعراس، والذي ضم مسابقات للمصممين الشباب ومشاركة من 100 شركة أزياء.",
+      "year": "2024",
+      "category": "event",
+      "link": "https://www.facebook.com/share/p/z6JfBw9X3gtS42B9/"
+    }
+  ],
+  "training": [
+    {
+      "title": "تدريب أصحاب البراندات والمصممات على أدوات الذكاء الاصطناعي",
+      "description": "تدريب أصحاب البراندات والمصممات على أدوات الذكاء الاصطناعي في مجال تكنولوجيا الأزياء داخل مراكز تدريب في الرياض خلال 2025 و2026.",
+      "year": "2026",
+      "category": "training",
+      "link": "https://drive.google.com/drive/folders/1XUH9t6uL7kjC5_QDM7Dij0bbj0wJEOCr?usp=sharing"
+    },
+    {
+      "title": "تدريب كوادر القطاع النسيجي العام",
+      "description": "تدريب كوادر القطاع النسيجي العام التابع لوزارة الصناعة على التحول الرقمي في معامل الألبسة الجاهزة، مع تنسيق رعاية كاملة للمشروع مع منظمة UNDP ضمن تمكين الشباب.",
+      "year": "2023",
+      "category": "training",
+      "link": "https://www.facebook.com/share/p/jT7s8ERbYpEiEFg2/"
+    },
+    {
+      "title": "ورش التحول الرقمي في شركات الألبسة الجاهزة الخاصة",
+      "description": "تنفيذ تدريبات وورش في شركات الألبسة الجاهزة الخاصة في سوريا والتابعة لوزارة الصناعة، لإدخال التحول الرقمي على خطوط الإنتاج وتوظيف المتدربين مباشرة في الشركات المتعاونة.",
+      "year": "2023",
+      "category": "training",
+      "link": "https://drive.google.com/drive/folders/1WmzeZE2m6ISHrsyS390f3WdIZ9wo0HWZ?usp=drive_link"
+    },
+    {
+      "title": "تأهيل الكوادر على البرامج الرقمية لخطوط الإنتاج",
+      "description": "تنسيق وتنفيذ المعرض الأول بالتعاون مع القطاع العام ومنظمة UNDP، بعد تأهيل الكوادر على البرامج الرقمية لخطوط إنتاج معامل الألبسة الجاهزة، بما ساهم في زيادة الإنتاجية ورفع الكفاءة والجودة.",
+      "year": "2023",
+      "category": "training",
+      "link": "https://www.facebook.com/share/p/azFsV1wJsdQV6e6s/"
+    },
+    {
+      "title": "أعمال طلاب التصميم الرقمي في مركز WISDOM",
+      "description": "عرض أعمال طلاب التصميم الرقمي الذين تم تدريبهم في مركز WISDOM.",
+      "year": "2023",
+      "category": "training",
+      "link": "https://www.facebook.com/share/p/Ee7YicKfZQC8DqqD/"
+    },
+    {
+      "title": "تدريب تطوعي في الإدارة ومهارات التواصل",
+      "description": "تنفيذ تدريب تطوعي في مجال الإدارة ومهارات التواصل، مع تنظيم الحقيبة التدريبية بالكامل في جمعية أمهات الخير لدعم وتمكين النساء في إدارة الأولويات والتواصل مع الآخرين.",
+      "year": "2023",
+      "category": "training",
+      "link": "https://www.facebook.com/share/p/WCaXM5chFUcuGbgq/"
+    }
+  ],
+  "honors": [
+    {
+      "title": "تكريم نادي رواد الأزياء في جدة",
+      "description": "تكريم ضمن معرض الأزياء والنسيج في جدة بعد المشاركة في ندوة الذكاء الاصطناعي والتحول الرقمي لأتمتة خطوط الإنتاج في صناعة الأزياء.",
+      "year": "2025",
+      "category": "honor",
+      "link": "https://drive.google.com/drive/folders/1yTotL7tDVqpe-Fh-Xpq3NPGX3mcctz5O?usp=sharing"
+    },
+    {
+      "title": "تكريم شركة Pyramids في الرياض",
+      "description": "تكريم من شركة Pyramids ضمن معرض الأزياء والنسيج في الرياض لعام 2025 بعد المشاركة في ندوة الذكاء الاصطناعي والتحول الرقمي لأتمتة خطوط الإنتاج.",
+      "year": "2025",
+      "category": "honor",
+      "link": "https://drive.google.com/file/d/1LXJ5y72n4aT5bMXSFfeA9eIxtniqmCl6/view?usp=sharing"
+    },
+    {
+      "title": "تكريم وزارة الاقتصاد والصناعة",
+      "description": "تكريم من وزارة الاقتصاد والصناعة بعد الفوز بأفضل مشروع نسيج مبتكر في معرض دمشق الدولي لعام 2025.",
+      "year": "2025",
+      "category": "honor",
+      "link": "https://drive.google.com/drive/folders/16Xc91us_vxYbjXJbnQcYmjcB9AljOcvw?usp=sharing"
+    },
+    {
+      "title": "تكريم وزير الصناعة والتجارة",
+      "description": "تكريم من وزير الصناعة والتجارة في معرض أعمال الكوادر التي تم تدريبها ضمن مشروع تمكين الشباب، والذي تم تنسيقه كأول معرض نسيجي للقطاع العام برعاية القطاع الخاص.",
+      "year": "2023",
+      "category": "honor",
+      "link": "https://www.facebook.com/share/p/kuNU15XDaG1jbas1/"
+    },
+    {
+      "title": "تكريم الجمعية السورية لمصممي الأزياء",
+      "description": "تكريم من الجمعية السورية لمصممي الأزياء بعد نجاح مناقشة الدكتوراه في مجال الأقمشة الذكية وابتكار أزياء ذكية قائمة على أحبار ناقلة للكهرباء.",
+      "year": "2024",
+      "category": "honor",
+      "link": "https://www.facebook.com/share/p/VTA4jZk5kQrK9i2j/"
+    },
+    {
+      "title": "تكريم معرض مسايا للعروس",
+      "description": "تكريم خلال معرض مسايا للعروس بعد المساهمة في تنظيم عروض الأزياء والمشاركة في تقديم عرض أزياء.",
+      "year": "2024",
+      "category": "honor",
+      "link": "https://drive.google.com/drive/folders/11t3KUiLdZTqS_oah6HG_RvYN-pKBqgxH?usp=drive_link"
+    },
+    {
+      "title": "شهادة تفوق في معرض الباسل للاختراع",
+      "description": "شهادة تفوق عن مشروع تصميم وتنفيذ آلة مؤتمتة لقص تصاميم القماش CNC ضمن مشروع هندسة ميكانيك الصناعات النسيجية.",
+      "year": "2019",
+      "category": "honor",
+      "link": "https://www.facebook.com/share/p/hDVrCyAP4w41Foht/"
+    }
+  ]
+}
